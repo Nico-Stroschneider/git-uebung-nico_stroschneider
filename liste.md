@@ -1,1 +1,3 @@
 echo "# Einkaufsliste" 
+"- Mangos" 
+"- Eier" 
